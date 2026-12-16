@@ -1,7 +1,7 @@
 <!-- ============================================================
   BEFORE YOU PUSH: find & replace these placeholders
   Saket1909      -> your GitHub username
-  LINKEDIN_URL  -> your LinkedIn profile URL
+  https://www.linkedin.com/in/saket-raj-3318bb371  -> your LinkedIn profile URL
   Repo links    -> the real repo URLs of your projects
 ============================================================= -->
 
@@ -11,12 +11,12 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Kumar%20Saket%20Raj&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%C2%B7%20Java%20%C2%B7%20SQL%20%C2%B7%20Reliable%20Software&descSize=18&descAlignY=60" alt="header" width="100%"/>
 
 <a href="https://github.com/Saket1909">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=4FC3F7&center=true&vCenter=true&width=700&lines=B.Tech+CSE+(AI+%26+Data+Science)+%40+LNCT+Bhopal;I+build+AI-powered+applications;Java+%7C+Python+%7C+SQL+%7C+REST+APIs;I+enjoy+debugging+%26+root+cause+analysis;Open+to+internships+%26+entry-level+roles" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=4FC3F7&center=true&vCenter=true&width=700&lines=B.Tech+CSE+%28AI+%26+Data+Science%29+%40+LNCT+Bhopal;I+build+AI-powered+applications;Java+%7C+Python+%7C+SQL+%7C+REST+APIs;I+enjoy+debugging+%26+root+cause+analysis;Open+to+internships+%26+entry-level+roles" alt="Typing animation" />
 </a>
 
 <br/>
 
-<a href="LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/saket-raj-3318bb371"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:saketrajsaket.111999@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://komarev.com/ghpvc/?username=Saket1909&label=Profile%20Views&color=2c5364&style=for-the-badge" alt="Profile views"/>
 
@@ -29,9 +29,9 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/🎓_Degree-B.Tech_CSE_(AI_%26_DS)-0f2027?style=for-the-badge&labelColor=2c5364" alt="degree"/>
-<img src="https://img.shields.io/badge/🏫_College-LNCT_Bhopal-0f2027?style=for-the-badge&labelColor=2c5364" alt="college"/>
-<img src="https://img.shields.io/badge/📅_Batch-2027-0f2027?style=for-the-badge&labelColor=2c5364" alt="batch"/>
+<img src="https://img.shields.io/badge/Degree-B.Tech%20CSE%20AI%20%26%20DS-0f2027?style=for-the-badge&labelColor=2c5364" alt="degree"/>
+<img src="https://img.shields.io/badge/College-LNCT%20Bhopal-0f2027?style=for-the-badge&labelColor=2c5364" alt="college"/>
+<img src="https://img.shields.io/badge/Batch-2027-0f2027?style=for-the-badge&labelColor=2c5364" alt="batch"/>
 
 </div>
 
@@ -133,7 +133,7 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 [AI SQL Assistant Pro](https://github.com/Saket1909/REPO-NAME)
+### 🧠 [AI SQL Assistant Pro](https://github.com/Saket1909/AI-SQL-ASSISTANT-PRO)
 
 An AI-powered desktop app that turns plain English into SQL queries using the **Google Gemini API**.
 
@@ -151,7 +151,7 @@ An AI-powered desktop app that turns plain English into SQL queries using the **
 </td>
 <td width="50%" valign="top">
 
-### 📚 [AI Study Suite](https://github.com/Saket1909/REPO-NAME)
+### 📚 [AI Study Suite](https://github.com/Saket1909/AI-STUDY-SUITE)
 
 A full-stack AI study platform for students.
 
@@ -199,20 +199,13 @@ flowchart LR
 <br/>
 
 <!-- ================= STATS ================= -->
-## 📊 GitHub Stats
+## 📂 Explore My Work
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Saket1909&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saket1909&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Saket1909&theme=tokyonight&hide_border=true" alt="Streak stats"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Saket1909&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" width="95%"/>
+<a href="https://github.com/Saket1909?tab=repositories"><img src="https://img.shields.io/badge/All%20Repositories-View-2c5364?style=for-the-badge&logo=github&logoColor=white" alt="All repositories"/></a>
+<a href="https://github.com/Saket1909/AI-SQL-ASSISTANT-PRO"><img src="https://img.shields.io/badge/AI%20SQL%20Assistant%20Pro-Open-8E75B2?style=for-the-badge&logo=github&logoColor=white" alt="AI SQL Assistant Pro"/></a>
+<a href="https://github.com/Saket1909/AI-STUDY-SUITE"><img src="https://img.shields.io/badge/AI%20Study%20Suite-Open-339933?style=for-the-badge&logo=github&logoColor=white" alt="AI Study Suite"/></a>
 
 </div>
 
@@ -225,7 +218,7 @@ I'm open to internships and entry-level opportunities in software development an
 
 <div align="center">
 
-<a href="LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/saket-raj-3318bb371"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:saketrajsaket.111999@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 
 <br/><br/>
