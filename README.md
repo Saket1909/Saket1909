@@ -1,6 +1,6 @@
 <!-- ============================================================
   BEFORE YOU PUSH: find & replace these placeholders
-  USERNAME      -> your GitHub username
+  Saket1909      -> your GitHub username
   LINKEDIN_URL  -> your LinkedIn profile URL
   Repo links    -> the real repo URLs of your projects
 ============================================================= -->
@@ -10,7 +10,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Kumar%20Saket%20Raj&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%C2%B7%20Java%20%C2%B7%20SQL%20%C2%B7%20Reliable%20Software&descSize=18&descAlignY=60" alt="header" width="100%"/>
 
-<a href="https://github.com/USERNAME">
+<a href="https://github.com/Saket1909">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=4FC3F7&center=true&vCenter=true&width=700&lines=B.Tech+CSE+(AI+%26+Data+Science)+%40+LNCT+Bhopal;I+build+AI-powered+applications;Java+%7C+Python+%7C+SQL+%7C+REST+APIs;I+enjoy+debugging+%26+root+cause+analysis;Open+to+internships+%26+entry-level+roles" alt="Typing animation" />
 </a>
 
@@ -18,7 +18,7 @@
 
 <a href="LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:saketrajsaket.111999@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<img src="https://komarev.com/ghpvc/?username=USERNAME&label=Profile%20Views&color=2c5364&style=for-the-badge" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=Saket1909&label=Profile%20Views&color=2c5364&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
@@ -27,24 +27,68 @@
 <!-- ================= ABOUT ================= -->
 ## 👨‍💻 About Me
 
-```java
-public class KumarSaketRaj {
+<div align="center">
 
-    String role      = "CSE (AI & Data Science) Student";
-    String college   = "LNCT, Bhopal | Class of 2027";
-    String location  = "Bhopal, India";
+<img src="https://img.shields.io/badge/🎓_Degree-B.Tech_CSE_(AI_%26_DS)-0f2027?style=for-the-badge&labelColor=2c5364" alt="degree"/>
+<img src="https://img.shields.io/badge/🏫_College-LNCT_Bhopal-0f2027?style=for-the-badge&labelColor=2c5364" alt="college"/>
+<img src="https://img.shields.io/badge/📅_Batch-2027-0f2027?style=for-the-badge&labelColor=2c5364" alt="batch"/>
 
-    String[] languages   = {"Java", "Python", "SQL", "JavaScript"};
-    String[] interests   = {"AI Applications", "Debugging", "Root Cause Analysis", "REST APIs"};
+</div>
 
-    String currentFocus  = "Building reliable, AI-powered software";
-    String lookingFor    = "Internships & entry-level software / application support roles";
+<br/>
 
-    public String motto() {
-        return "Make it work, make it right, make it reliable.";
-    }
-}
-```
+> ### 💬 *"I like building things that are smart, and making sure they keep working."*
+> I'm a final-stage Computer Science student who builds AI-powered applications and enjoys the detective side of engineering: reading logs, tracing errors and finding root causes.
+
+<br/>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🧭 Quick Facts
+
+| | |
+|---|---|
+| 📍 **Location** | Bhopal, India |
+| 🎯 **Focus** | AI apps · Backend · Debugging |
+| 💼 **Looking for** | Internships & entry-level roles |
+| ⏰ **Availability** | Open to rotational shifts |
+| 🗣️ **Ask me about** | SQL, Java, REST APIs, Gemini API |
+
+</td>
+<td width="50%" valign="top">
+
+#### ⚡ What I Bring
+
+- 🧠 **AI integration:** turning LLM APIs into useful products
+- 🗄️ **Database fluency:** MySQL, JDBC, query design and optimization
+- 🔍 **Troubleshooting mindset:** log analysis and root cause analysis
+- 🏗️ **Clean architecture:** modular, object-oriented code
+- 🤝 **Team delivery:** Smart India Hackathon 2025 prototype
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>🌱 Currently exploring (click to expand)</b></summary>
+<br/>
+
+- 🐧 Linux command line and production troubleshooting
+- ☁️ GCP fundamentals: Cloud Run and BigQuery
+- 🧩 Data Structures & Algorithms practice
+- 📈 Making my projects more production-ready
+
+</details>
+
+<details>
+<summary><b>🎮 Beyond code (click to expand)</b></summary>
+<br/>
+
+🎧 Tech podcasts &nbsp;·&nbsp; 🏏 Cricket &nbsp;·&nbsp; 🎮 Video games
+
+</details>
 
 <br/>
 
@@ -89,7 +133,7 @@ public class KumarSaketRaj {
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 [AI SQL Assistant Pro](https://github.com/USERNAME/REPO-NAME)
+### 🧠 [AI SQL Assistant Pro](https://github.com/Saket1909/REPO-NAME)
 
 An AI-powered desktop app that turns plain English into SQL queries using the **Google Gemini API**.
 
@@ -107,7 +151,7 @@ An AI-powered desktop app that turns plain English into SQL queries using the **
 </td>
 <td width="50%" valign="top">
 
-### 📚 [AI Study Suite](https://github.com/USERNAME/REPO-NAME)
+### 📚 [AI Study Suite](https://github.com/Saket1909/REPO-NAME)
 
 A full-stack AI study platform for students.
 
@@ -159,16 +203,16 @@ flowchart LR
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Saket1909&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saket1909&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages"/>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=USERNAME&theme=tokyonight&hide_border=true" alt="Streak stats"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Saket1909&theme=tokyonight&hide_border=true" alt="Streak stats"/>
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=USERNAME&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" width="95%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Saket1909&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" width="95%"/>
 
 </div>
 
